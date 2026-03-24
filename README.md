@@ -1,5 +1,8 @@
 # App-Gastos
 
+<<<<<<< HEAD
+COMO PRIMER PASO TENEMOS LA ESTRUCTURA INICAL DE LA APP ECHA CON HTML
+=======
 Proyecto inicial de control de gastos con HTML/JS/CSS.
 
 ## Cómo usar
@@ -23,3 +26,4 @@ Proyecto inicial de control de gastos con HTML/JS/CSS.
 - `src/main.js`
 - `src/styles.css`
 - `.gitignore`
+>>>>>>> 76def11f5bf01d07476ecb620e82a85a9807e917
